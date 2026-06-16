@@ -1,0 +1,7 @@
+
+{
+  "manifest_version": 3,
+  "name": "Hello World",
+  "version": "1.0",
+  "description": "Hello World Extension"
+}
